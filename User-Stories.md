@@ -1,4 +1,4 @@
-## User
+### User
 * As a user I want to view my workplaces when I log in
 * As a user I want to see the channels when I enter the workplace
 * As a user I want easy navigation to Direct Messages, Calendar and Channels
@@ -13,7 +13,7 @@
   * Messages
   * Calendar events
 
-## Admin
+### Admin
 * As an admin I want to create Workplaces
 * As an admin I want to edit Workplaces
 * As an admin I want to manage workplace Channels
