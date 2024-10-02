@@ -14,6 +14,8 @@
 *	As a user I want to react to events
 *	Messages
 *	Calendar events
+
+## Admin:
 *	As an admin I want to create Workplaces
 *	As an admin I want to edit Workplaces
 *	As an admin I want to manage workplace Channels
