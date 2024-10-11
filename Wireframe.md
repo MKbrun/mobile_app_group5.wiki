@@ -1,4 +1,4 @@
-## Register Screen
+## Register / Login Screen
 
 <img width="345" alt="image" src="https://github.com/user-attachments/assets/2266f3b0-4ba0-4d19-99f4-728d137b93af">
 
