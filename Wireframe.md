@@ -18,7 +18,7 @@
 <img width="352" alt="image" src="https://github.com/user-attachments/assets/59344db4-f548-4227-94dc-af92ff5cf44e">
 
 
-## Calender Screens
+## Calendar Screens
 
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/ad4095b8-91e3-4a6d-b22f-c85137c7281d">
 
