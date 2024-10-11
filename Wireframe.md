@@ -18,14 +18,14 @@
 <img width="352" alt="image" src="https://github.com/user-attachments/assets/59344db4-f548-4227-94dc-af92ff5cf44e">
 
 
-## Channel Screens
-
-<img width="704" alt="image" src="https://github.com/user-attachments/assets/28806359-8eea-419d-a465-8fc67ac9f0fd">
-
-
 ## Calender Screens
 
 <img width="705" alt="image" src="https://github.com/user-attachments/assets/ad4095b8-91e3-4a6d-b22f-c85137c7281d">
+
+
+## Channel Screens
+
+<img width="704" alt="image" src="https://github.com/user-attachments/assets/28806359-8eea-419d-a465-8fc67ac9f0fd">
 
 
 ## Message Screens
