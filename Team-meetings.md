@@ -8,4 +8,4 @@
 |22.11.2024   |10:00   |14:00   |Navigation, Firebase, channels and chat   |
 |29.11.2024   |10:00   |18:00   |Started working on backend functionality in chat, channel and user login using firebase   |
 |30.11.2024   |10:00   |20:30   |Finished backend functionality in chat, channel and user login using firebase   |
-|01.12.2024   |10:00   |X       |Design, documentation and finishing touches   |
+|01.12.2024   |10:00   |20.00   |Design, documentation and finishing touches   |
