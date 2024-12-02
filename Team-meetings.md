@@ -1,7 +1,7 @@
 |Date  |Start |Finish   |Description |
 |---|---|---|---|
 |27.09.2024   |11:00   |12:40   |First group meeting. Split up different roles. Discussed expectations to the subject.   | 
-|02.10.2024   |10:00   |12:00   |Set up git repo and issues. Theory crafting the applications layout, which features we would want.   | 
+|02.10.2024   |10:00   |14:00   |Set up git repo and issues. Theory crafting the applications layout, which features we would want.   | 
 |10.10.2024   |16:00   |20:00   |Created a Wireframe of the application and made a presentation explaining its features.   | 
 |25.10.2024   |16:00   |19:00   |Discussed further functionality and how the navigation in app would work. Set up some firebase structure.   | 
 |15.11.2024   |10:00   |13:00   |Meeting with teacher discussing progress and set up Firestore Database for storing user data.    | 
